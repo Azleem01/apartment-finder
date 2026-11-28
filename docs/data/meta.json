@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-28T04:35:33.008392+00:00",
- "generated_at_human": "Sat 28 Nov 2026, 04:35 UTC",
- "count": 0,
- "scanned": 0,
- "within_budget": 0,
+ "generated_at": "2026-11-28T14:00:15.262217+00:00",
+ "generated_at_human": "Sat 28 Nov 2026, 14:00 UTC",
+ "count": 33,
+ "scanned": 239,
+ "within_budget": 237,
  "posted_within_days": 0,
  "sources": [
   "SpareRoom"
  ],
  "scanned_by_source": {
-  "SpareRoom": 0
+  "SpareRoom": 239
  },
  "results_by_source": {
-  "SpareRoom": 0
+  "SpareRoom": 33
  },
  "budget": {
   "min": 500,
