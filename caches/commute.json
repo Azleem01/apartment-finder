@@ -735,9 +735,9 @@
 "summary": "47 min \u00b7 Northern \u2192 Victoria \u2192 District \u2192 bus 360"
 },
 "13513144": {
-"_fetched": "2026-09-12",
-"minutes": 51,
-"summary": "51 min \u00b7 Jubilee \u2192 District"
+"_fetched": "2026-11-30",
+"minutes": 50,
+"summary": "50 min \u00b7 bus 21 \u2192 Northern \u2192 Circle"
 },
 "13550272": {
 "_fetched": "2026-09-30",
@@ -1289,6 +1289,11 @@
 "minutes": 53,
 "summary": "53 min \u00b7 National Rail \u2192 Victoria \u2192 District"
 },
+"15361002": {
+"_fetched": "2026-11-30",
+"minutes": 46,
+"summary": "46 min \u00b7 bus 95 \u2192 Central \u2192 Circle \u2192 bus 360"
+},
 "15369226": {
 "_fetched": "2026-10-14",
 "minutes": 40,
@@ -1628,6 +1633,11 @@
 "_fetched": "2026-11-14",
 "minutes": 35,
 "summary": "35 min \u00b7 Piccadilly \u2192 bus 360"
+},
+"15615725": {
+"_fetched": "2026-11-30",
+"minutes": 34,
+"summary": "34 min \u00b7 District \u2192 bus 360"
 },
 "15624165": {
 "_fetched": "2026-10-19",
@@ -2353,6 +2363,11 @@
 "_fetched": "2026-11-19",
 "minutes": 50,
 "summary": "50 min \u00b7 bus 22 \u2192 District"
+},
+"16012807": {
+"_fetched": "2026-11-30",
+"minutes": 49,
+"summary": "49 min \u00b7 District"
 },
 "16015758": {
 "_fetched": "2026-10-11",
@@ -3724,6 +3739,11 @@
 "minutes": 26,
 "summary": "26 min \u00b7 bus 28 \u2192 District \u2192 bus 360"
 },
+"17077934": {
+"_fetched": "2026-11-30",
+"minutes": 47,
+"summary": "47 min \u00b7 bus 91 \u2192 Piccadilly \u2192 bus 360"
+},
 "17078276": {
 "_fetched": "2026-10-11",
 "minutes": 54,
@@ -4563,6 +4583,11 @@
 "_fetched": "2026-10-04",
 "minutes": 50,
 "summary": "50 min \u00b7 bus 249 \u2192 Northern \u2192 Victoria \u2192 Circle"
+},
+"17461327": {
+"_fetched": "2026-11-30",
+"minutes": 39,
+"summary": "39 min \u00b7 Victoria \u2192 District"
 },
 "17461554": {
 "_fetched": "2026-08-28",
@@ -7734,6 +7759,11 @@
 "minutes": 43,
 "summary": "43 min \u00b7 bus 22 \u2192 District"
 },
+"18210010": {
+"_fetched": "2026-11-30",
+"minutes": 51,
+"summary": "51 min \u00b7 Northern \u2192 Victoria \u2192 District"
+},
 "18210351": {
 "_fetched": "2026-09-04",
 "minutes": 39,
@@ -8138,6 +8168,11 @@
 "_fetched": "2026-09-27",
 "minutes": 41,
 "summary": "41 min \u00b7 bus 137 \u2192 District \u2192 bus 360"
+},
+"18258974": {
+"_fetched": "2026-11-30",
+"minutes": 45,
+"summary": "45 min \u00b7 bus 337 \u2192 District"
 },
 "18259161": {
 "_fetched": "2026-08-21",
@@ -11470,9 +11505,9 @@
 "summary": "48 min \u00b7 bus 272 \u2192 District \u2192 bus 360"
 },
 "18410436": {
-"_fetched": "2026-09-02",
-"minutes": 58,
-"summary": "58 min \u00b7 bus 493 \u2192 District"
+"_fetched": "2026-11-30",
+"minutes": 56,
+"summary": "56 min \u00b7 bus 493 \u2192 District"
 },
 "18410456": {
 "_fetched": "2026-09-02",
@@ -24490,7 +24525,7 @@
 "summary": "41 min \u00b7 Victoria \u2192 Circle \u2192 bus 70"
 },
 "18497785": {
-"_fetched": "2026-11-18",
+"_fetched": "2026-11-30",
 "minutes": 58,
 "summary": "58 min \u00b7 bus 63 \u2192 Bakerloo \u2192 District \u2192 bus 360"
 },
@@ -26489,6 +26524,11 @@
 "minutes": 43,
 "summary": "43 min \u00b7 Jubilee \u2192 District \u2192 bus 360"
 },
+"18509789": {
+"_fetched": "2026-11-30",
+"minutes": 52,
+"summary": "52 min \u00b7 Northern \u2192 Victoria \u2192 District \u2192 bus 360"
+},
 "18509795": {
 "_fetched": "2026-11-26",
 "minutes": 63,
@@ -26844,10 +26884,20 @@
 "minutes": 38,
 "summary": "38 min \u00b7 bus 49 \u2192 bus 360"
 },
+"18511927": {
+"_fetched": "2026-11-30",
+"minutes": 52,
+"summary": "52 min \u00b7 bus 32 \u2192 Jubilee \u2192 District \u2192 bus 360"
+},
 "18511934": {
 "_fetched": "2026-11-28",
 "minutes": 49,
 "summary": "49 min \u00b7 District"
+},
+"18511941": {
+"_fetched": "2026-11-30",
+"minutes": 51,
+"summary": "51 min \u00b7 bus 253 \u2192 Victoria \u2192 District"
 },
 "18511942": {
 "_fetched": "2026-11-28",
@@ -26983,6 +27033,96 @@
 "_fetched": "2026-11-30",
 "minutes": 31,
 "summary": "31 min \u00b7 bus 49"
+},
+"18513130": {
+"_fetched": "2026-11-30",
+"minutes": 49,
+"summary": "49 min \u00b7 Northern \u2192 Victoria \u2192 District"
+},
+"18513174": {
+"_fetched": "2026-11-30",
+"minutes": 49,
+"summary": "49 min \u00b7 bus 436 \u2192 Victoria \u2192 District"
+},
+"18513177": {
+"_fetched": "2026-11-30",
+"minutes": 49,
+"summary": "49 min \u00b7 bus 436 \u2192 Victoria \u2192 District"
+},
+"18513231": {
+"_fetched": "2026-11-30",
+"minutes": 43,
+"summary": "43 min \u00b7 bus 432 \u2192 Victoria \u2192 District \u2192 bus 360"
+},
+"18513274": {
+"_fetched": "2026-11-30",
+"minutes": 41,
+"summary": "41 min \u00b7 Northern \u2192 Victoria \u2192 District \u2192 bus 360"
+},
+"18513306": {
+"_fetched": "2026-11-30",
+"minutes": 50,
+"summary": "50 min \u00b7 bus 33 \u2192 District \u2192 bus 360"
+},
+"18513309": {
+"_fetched": "2026-11-30",
+"minutes": 44,
+"summary": "44 min \u00b7 bus 436 \u2192 Victoria \u2192 District"
+},
+"18513393": {
+"_fetched": "2026-11-30",
+"minutes": 51,
+"summary": "51 min \u00b7 Piccadilly \u2192 bus 74"
+},
+"18513477": {
+"_fetched": "2026-11-30",
+"minutes": 44,
+"summary": "44 min \u00b7 bus 59 \u2192 Victoria \u2192 District \u2192 bus 360"
+},
+"18513488": {
+"_fetched": "2026-11-30",
+"minutes": 45,
+"summary": "45 min \u00b7 bus 432 \u2192 Victoria \u2192 District \u2192 bus 360"
+},
+"18513494": {
+"_fetched": "2026-11-30",
+"minutes": 48,
+"summary": "48 min \u00b7 bus E3 \u2192 District"
+},
+"18513506": {
+"_fetched": "2026-11-30",
+"minutes": 41,
+"summary": "41 min \u00b7 Central \u2192 Circle \u2192 bus 360"
+},
+"18513520": {
+"_fetched": "2026-11-30",
+"minutes": 55,
+"summary": "55 min \u00b7 bus 226 \u2192 Jubilee \u2192 Piccadilly"
+},
+"18513529": {
+"_fetched": "2026-11-30",
+"minutes": 50,
+"summary": "50 min \u00b7 Jubilee \u2192 Circle"
+},
+"18513535": {
+"_fetched": "2026-11-30",
+"minutes": 47,
+"summary": "47 min \u00b7 bus 91 \u2192 Victoria \u2192 Circle"
+},
+"18513540": {
+"_fetched": "2026-11-30",
+"minutes": 53,
+"summary": "53 min \u00b7 bus 218 \u2192 Central \u2192 Circle \u2192 bus 70"
+},
+"18513552": {
+"_fetched": "2026-11-30",
+"minutes": 47,
+"summary": "47 min \u00b7 bus 91 \u2192 Victoria \u2192 Circle"
+},
+"18513570": {
+"_fetched": "2026-11-30",
+"minutes": 53,
+"summary": "53 min \u00b7 Northern \u2192 Victoria \u2192 District \u2192 bus 360"
 },
 "1880224": {
 "_fetched": "2026-08-21",
@@ -27323,6 +27463,11 @@
 "_fetched": "2026-09-30",
 "minutes": 53,
 "summary": "53 min \u00b7 bus 21 \u2192 Victoria \u2192 District \u2192 bus 360"
+},
+"3600157": {
+"_fetched": "2026-11-30",
+"minutes": 46,
+"summary": "46 min \u00b7 bus 52"
 },
 "3614491": {
 "_fetched": "2026-11-16",
