@@ -1,5 +1,69 @@
 [
  {
+  "id": "18532513",
+  "source": "SpareRoom",
+  "title": "Guardian Accommodation Available \u2013 Paddington",
+  "url": "https://www.spareroom.co.uk/flatshare/london/paddington/18532513",
+  "price_pcm": 800,
+  "price_raw": "\u00a3800 pcm",
+  "postcode": "W2",
+  "neighbourhood": "Paddington",
+  "property_type": "property",
+  "rooms_in_property": "9",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": false,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/10/11/101122116.jpg",
+  "verified": false,
+  "num_photos": 1,
+  "risk_flags": [],
+  "lat": 51.5207054876698,
+  "lng": -0.169872974928414,
+  "bills_included": "yes",
+  "available": "21st Dec 2026",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "",
+  "furnishings": "Unfurnished",
+  "description": "We're pleased to offer a new guardian opportunity in a great Paddington location!We have 9 bedrooms available in a spacious property, ideally situated in the W2 area, with excellent transport links and local amenities nearbyLicence Fee: \u00a3800 per monthAll bills included9 bedrooms ",
+  "commute_minutes": 33,
+  "commute_summary": "33 min \u00b7 Circle \u2192 bus 360",
+  "suitability": 74,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.657,
+    "weight": 0.35,
+    "points": 23.0,
+    "note": "\u00a3800 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.74,
+    "weight": 0.4,
+    "points": 29.6,
+    "note": "33 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
   "id": "1178877",
   "source": "SpareRoom",
   "title": "Mon-Frid room in spacious 2 bedroom flat, Fulham",
@@ -64,6 +128,70 @@
   }
  },
  {
+  "id": "18532629",
+  "source": "SpareRoom",
+  "title": "Bright Single Room 10 Min to North Acton",
+  "url": "https://www.spareroom.co.uk/flatshare/london/north_acton/18532629",
+  "price_pcm": 672,
+  "price_raw": "\u00a3672 pcm",
+  "postcode": "W3",
+  "neighbourhood": "North Acton",
+  "property_type": "flat",
+  "rooms_in_property": "5",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/98/81/98810195.jpg",
+  "verified": false,
+  "num_photos": 7,
+  "risk_flags": [],
+  "lat": 51.519778030943,
+  "lng": -0.264514046351281,
+  "bills_included": "yes",
+  "available": "Available now",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "single",
+  "furnishings": "Furnished",
+  "description": "A bright single room in a five-bedroom shared house in Acton, a ten-minute walk from North Acton station.The roomRoom S3 is \u00a3672 a month. It's a light, tidy single with a big window, a white single bed, a desk and chair by the window, bedside drawers and a double wardrobe, and wo",
+  "commute_minutes": 44,
+  "commute_summary": "44 min \u00b7 bus 266 \u2192 Central \u2192 Circle \u2192 bus 360",
+  "suitability": 71,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.803,
+    "weight": 0.35,
+    "points": 28.1,
+    "note": "\u00a3672 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.52,
+    "weight": 0.4,
+    "points": 20.8,
+    "note": "44 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-18 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
   "id": "18532168",
   "source": "SpareRoom",
   "title": "Spacious & Well-Presented Double Room ",
@@ -106,6 +234,134 @@
     "weight": 0.4,
     "points": 25.6,
     "note": "38 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-18 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18532198",
+  "source": "SpareRoom",
+  "title": "Beautiful en-suite room in the heart of Marlyebone",
+  "url": "https://www.spareroom.co.uk/flatshare/london/baker_street/18532198",
+  "price_pcm": 800,
+  "price_raw": "\u00a3800 pcm",
+  "postcode": "NW1",
+  "neighbourhood": "Baker Street",
+  "property_type": "flat",
+  "rooms_in_property": "3",
+  "advertiser_role": "current flatmate",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/10/09/100914656.jpg",
+  "verified": false,
+  "num_photos": 3,
+  "risk_flags": [],
+  "lat": 51.5231439058421,
+  "lng": -0.153754750728335,
+  "bills_included": "yes",
+  "available": "Available now",
+  "min_term": "6 months",
+  "max_term": "None",
+  "room_type": "",
+  "furnishings": "Furnished",
+  "description": "We are looking long for someone who\u2019s able to take over 1 en-suite room in the heart of Marlyebone. about us: we are both 2 female professionals working London, Spanish girl and Japanese girl we both love socialising and working out and travelling. Feel free to contact me if you\u2019",
+  "commute_minutes": 39,
+  "commute_summary": "39 min \u00b7 bus 18 \u2192 Circle \u2192 bus 360",
+  "suitability": 69,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.657,
+    "weight": 0.35,
+    "points": 23.0,
+    "note": "\u00a3800 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.62,
+    "weight": 0.4,
+    "points": 24.8,
+    "note": "39 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-18 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18532627",
+  "source": "SpareRoom",
+  "title": "Double Room in Oval / Bills Included",
+  "url": "https://www.spareroom.co.uk/flatshare/london/oval/18532627",
+  "price_pcm": 870,
+  "price_raw": "\u00a3870 pcm",
+  "postcode": "SE11",
+  "neighbourhood": "Oval",
+  "property_type": "flat",
+  "rooms_in_property": "4",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/98/81/98810195.jpg",
+  "verified": false,
+  "num_photos": 4,
+  "risk_flags": [],
+  "lat": 51.4835112643991,
+  "lng": -0.113279797655907,
+  "bills_included": "yes",
+  "available": "Available now",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "Double room \u00b7 \u00a3850 pcm \u00b7 Deposit 1 month \u00b7 All bills includedThis double room is part of a shared home close to Oval station.The four-bedroom shared home has a communal kitchen and shared bathroom facilities.Oval station is approximately 3 minutes away on foot.Message us to book ",
+  "commute_minutes": 35,
+  "commute_summary": "35 min \u00b7 Northern \u2192 Victoria \u2192 District \u2192 bus 360",
+  "suitability": 68,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.53,
+    "weight": 0.35,
+    "points": 18.6,
+    "note": "\u00a3870 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.7,
+    "weight": 0.4,
+    "points": 28.0,
+    "note": "35 min to Imperial"
    },
    "bills": {
     "score": 1.0,
@@ -256,48 +512,112 @@
   }
  },
  {
-  "id": "3118090",
+  "id": "18530398",
   "source": "SpareRoom",
-  "title": "\ud83c\udf08\ud83c\udff3\ufe0f\u200d\ud83c\udf08Modern Double Room in London City Centre\u2728",
-  "url": "https://www.spareroom.co.uk/flatshare/london/aldgate_east/3118090",
-  "price_pcm": 890,
-  "price_raw": "\u00a3890 pcm",
-  "postcode": "E1",
-  "neighbourhood": "Aldgate East",
+  "title": "\ud83c\udfe1Hassle-Free Rental \u2013 Just Bring Your Suitcase",
+  "url": "https://www.spareroom.co.uk/flatshare/london/east_acton/18530398",
+  "price_pcm": 824,
+  "price_raw": "\u00a3824 pcm",
+  "postcode": "W3",
+  "neighbourhood": "East Acton",
   "property_type": "flat",
-  "rooms_in_property": "2",
-  "advertiser_role": "current flatmate",
+  "rooms_in_property": "4",
+  "advertiser_role": "agent",
   "days_old": 0,
   "days_old_known": true,
-  "available_now": true,
-  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/10/23/102350320.jpg",
+  "available_now": false,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
   "verified": false,
-  "num_photos": 9,
+  "num_photos": 6,
   "risk_flags": [],
-  "lat": 51.5146869180844,
-  "lng": -0.0705658627269643,
+  "lat": 51.5133277581684,
+  "lng": -0.249022905515368,
   "bills_included": "yes",
-  "available": "Available now",
-  "min_term": "6 months",
+  "available": "5th Jan 2027",
+  "min_term": "None",
   "max_term": "None",
-  "room_type": "double",
+  "room_type": "",
   "furnishings": "Furnished",
-  "description": "\ud83c\udfe1Bills Included \ud83c\udf08\ud83c\udff3\ufe0f\u200d\ud83c\udf08GAY FLATSHARE-\u2728Modern Bright Double Room @ London City Centre (Zone1) \ud83c\udf08\ud83c\udff3\ufe0f\u200d\ud83c\udf08\ud83c\udfe1Apartment/ Room Description:Bright modern double room for rent in a modern apartment with very comfortable and conveniently located right at the London City Centre & right next to Ald",
-  "commute_minutes": 35,
-  "commute_summary": "35 min \u00b7 District \u2192 bus 360",
+  "description": "A fantastic opportunity to rent a spacious room in a well-located shared flat in the popular East Acton area.The flat is shared with three other occupants and offers plenty of communal space, making it a comfortable and convenient place to call home.The property benefits from:\ud83d\udecf\ufe0f ",
+  "commute_minutes": 42,
+  "commute_summary": "42 min \u00b7 Central \u2192 Circle \u2192 bus 360",
   "suitability": 66,
   "score_breakdown": {
    "budget": {
-    "score": 0.46,
+    "score": 0.63,
     "weight": 0.35,
-    "points": 16.1,
-    "note": "\u00a3890 pcm \u2014 above your preferred \u00a3850"
+    "points": 22.0,
+    "note": "\u00a3824 pcm (best value \u2264 \u00a3850)"
    },
    "commute": {
-    "score": 0.7,
+    "score": 0.56,
     "weight": 0.4,
-    "points": 28.0,
-    "note": "35 min to Imperial"
+    "points": 22.4,
+    "note": "42 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "17553337",
+  "source": "SpareRoom",
+  "title": "1 great room 5min Walk from OVAL tube",
+  "url": "https://www.spareroom.co.uk/flatshare/london/oval/17553337",
+  "price_pcm": 875,
+  "price_raw": "\u00a3875 pcm",
+  "postcode": "SW8",
+  "neighbourhood": "Oval",
+  "property_type": "flat",
+  "rooms_in_property": "4",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/94/76/94760402.jpg",
+  "verified": false,
+  "num_photos": 7,
+  "risk_flags": [],
+  "lat": 51.4814488182637,
+  "lng": -0.115851047772974,
+  "bills_included": "yes",
+  "available": "Available now",
+  "min_term": "2 months",
+  "max_term": "None",
+  "room_type": "",
+  "furnishings": "Furnished",
+  "description": "Great DOUBLE massiveRoom | Less Than 15 Min to London Oval | Available in Now\ud83d\udccd Excellent transport links to Central London.\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\ud83c\udfe0 THE ROOM & PROPERTY\u2714\ufe0f Fully furnished double room & fully equipped kitchen\u2714\ufe0f bathroom shared with 4 more\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2705 UTILITIES COVER :\u2714\ufe0f C",
+  "commute_minutes": 38,
+  "commute_summary": "38 min \u00b7 bus 36 \u2192 Victoria \u2192 District",
+  "suitability": 65,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.512,
+    "weight": 0.35,
+    "points": 17.9,
+    "note": "\u00a3875 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.64,
+    "weight": 0.4,
+    "points": 25.6,
+    "note": "38 min to Imperial"
    },
    "bills": {
     "score": 1.0,
@@ -384,6 +704,70 @@
   }
  },
  {
+  "id": "17894197",
+  "source": "SpareRoom",
+  "title": "\ud83c\udf1f Riverside flatshare - stylish small Double Room",
+  "url": "https://www.spareroom.co.uk/flatshare/london/hammersmith_and_fulham/17894197",
+  "price_pcm": 950,
+  "price_raw": "\u00a3950 pcm",
+  "postcode": "W6",
+  "neighbourhood": "Hammersmith and Fulham",
+  "property_type": "flat",
+  "rooms_in_property": "3",
+  "advertiser_role": "current flatmate",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": false,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/10/05/100540668.jpg",
+  "verified": true,
+  "num_photos": 9,
+  "risk_flags": [],
+  "lat": 51.4902203273795,
+  "lng": -0.225712799835672,
+  "bills_included": "yes",
+  "available": "31st Jan 2027",
+  "min_term": "2 months",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "If you are looking for a cozy room in a clean, unique split-level home just a stroll from our stunning Thames, we might be your perfect match :)\"All pictures are current\".\ud83d\udecb\ufe0f The HomeSplit over two levels:\u2022 Bright ground floor with a modern kitchen (AI washer, dryer, fridge & sepa",
+  "commute_minutes": 29,
+  "commute_summary": "29 min \u00b7 District \u2192 bus 360",
+  "suitability": 63,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.25,
+    "weight": 0.35,
+    "points": 8.8,
+    "note": "\u00a3950 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.81,
+    "weight": 0.4,
+    "points": 32.4,
+    "note": "29 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
   "id": "18465152",
   "source": "SpareRoom",
   "title": "Single Room in a Clean & Peaceful Home for  Male",
@@ -438,70 +822,6 @@
     "weight": 0.1,
     "points": 6.6,
     "note": "available 2026-12-18 (late); no max term"
-   },
-   "freshness": {
-    "score": 1.0,
-    "weight": 0.05,
-    "points": 5.0,
-    "note": "listed today"
-   }
-  }
- },
- {
-  "id": "18530216",
-  "source": "SpareRoom",
-  "title": "\ud83c\udfe1Double Room (Single Use) - White City, Zone 2",
-  "url": "https://www.spareroom.co.uk/flatshare/london/white_city/18530216",
-  "price_pcm": 850,
-  "price_raw": "\u00a3850 pcm",
-  "postcode": "W12",
-  "neighbourhood": "White City",
-  "property_type": "house",
-  "rooms_in_property": "5",
-  "advertiser_role": "agent",
-  "days_old": 0,
-  "days_old_known": true,
-  "available_now": false,
-  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/89/81/89810592.jpg",
-  "verified": false,
-  "num_photos": 12,
-  "risk_flags": [],
-  "lat": 51.5124041119978,
-  "lng": -0.246695998830811,
-  "bills_included": "yes",
-  "available": "4th Jan 2027",
-  "min_term": "None",
-  "max_term": "None",
-  "room_type": "double",
-  "furnishings": "Furnished",
-  "description": "\ud83c\udfe1 Spacious Double Room (Single Use) with Private Garden Access \u2013 White City, Zone 2 \"\ud83d\udccd Location: W12 0QE \" \ud83d\udecc Double Room (Single Use Only) \ud83d\udcb0 \u00a3850/Month - All Bills Included! \ud83d\udcc5 Available from 04/01/2027 \ud83c\udf3f Bonus: Direct access to a private garden \u2013 perfect for relaxing! \ud83c\udfe0 Property ",
-  "commute_minutes": 44,
-  "commute_summary": "44 min \u00b7 Central \u2192 Circle \u2192 bus 360",
-  "suitability": 63,
-  "score_breakdown": {
-   "budget": {
-    "score": 0.6,
-    "weight": 0.35,
-    "points": 21.0,
-    "note": "\u00a3850 pcm (best value \u2264 \u00a3850)"
-   },
-   "commute": {
-    "score": 0.52,
-    "weight": 0.4,
-    "points": 20.8,
-    "note": "44 min to Imperial"
-   },
-   "bills": {
-    "score": 1.0,
-    "weight": 0.1,
-    "points": 10.0,
-    "note": "bills included"
-   },
-   "tenancy": {
-    "score": 0.66,
-    "weight": 0.1,
-    "points": 6.6,
-    "note": "availability unknown; no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -576,48 +896,48 @@
   }
  },
  {
-  "id": "18532198",
+  "id": "18532546",
   "source": "SpareRoom",
-  "title": "Beautiful en-suite room in the heart of Marlyebone",
-  "url": "https://www.spareroom.co.uk/flatshare/london/baker_street/18532198",
-  "price_pcm": 900,
-  "price_raw": "\u00a3900 pcm",
-  "postcode": "NW1",
-  "neighbourhood": "Baker Street",
-  "property_type": "flat",
-  "rooms_in_property": "3",
-  "advertiser_role": "current flatmate",
+  "title": "All bills Included-Student friendly- 4 mins to \ud83d\ude86",
+  "url": "https://www.spareroom.co.uk/flatshare/london/willesden_junction/18532546",
+  "price_pcm": 867,
+  "price_raw": "\u00a3867 pcm",
+  "postcode": "NW10",
+  "neighbourhood": "Willesden Junction",
+  "property_type": "house",
+  "rooms_in_property": "6",
+  "advertiser_role": "agent",
   "days_old": 0,
   "days_old_known": true,
-  "available_now": true,
-  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/10/09/100914656.jpg",
+  "available_now": false,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
   "verified": false,
-  "num_photos": 3,
+  "num_photos": 6,
   "risk_flags": [],
-  "lat": 51.5231439058421,
-  "lng": -0.153754750728335,
+  "lat": 51.5334998239129,
+  "lng": -0.241799748238077,
   "bills_included": "yes",
-  "available": "Available now",
-  "min_term": "6 months",
+  "available": "22nd Jan 2027",
+  "min_term": "None",
   "max_term": "None",
   "room_type": "",
   "furnishings": "Furnished",
-  "description": "We are looking long for someone who\u2019s able to take over 1 en-suite room in the heart of Marlyebone. about us: we are both 2 female professionals working London, Spanish girl and Japanese girl we both love socialising and working out and travelling. Feel free to contact me if you\u2019",
-  "commute_minutes": 39,
-  "commute_summary": "39 min \u00b7 bus 18 \u2192 Circle \u2192 bus 360",
+  "description": "Two lovely rooms available in the popular and well-connected area of Willesden Junction, offering comfortable living in a convenient West London location.The property benefits from a spacious shared kitchen with 2 separate cooking areas, providing extra convenience for residents.",
+  "commute_minutes": 45,
+  "commute_summary": "45 min \u00b7 Overground \u2192 District",
   "suitability": 61,
   "score_breakdown": {
    "budget": {
-    "score": 0.425,
+    "score": 0.54,
     "weight": 0.35,
-    "points": 14.9,
-    "note": "\u00a3900 pcm \u2014 above your preferred \u00a3850"
+    "points": 18.9,
+    "note": "\u00a3867 pcm \u2014 above your preferred \u00a3850"
    },
    "commute": {
-    "score": 0.62,
+    "score": 0.5,
     "weight": 0.4,
-    "points": 24.8,
-    "note": "39 min to Imperial"
+    "points": 20.0,
+    "note": "45 min to Imperial"
    },
    "bills": {
     "score": 1.0,
@@ -629,7 +949,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-18 (late); no max term"
+    "note": "availability unknown; no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -704,60 +1024,60 @@
   }
  },
  {
-  "id": "18396806",
+  "id": "18532450",
   "source": "SpareRoom",
-  "title": "\ud83d\udd25 Aldgate East | \u00a3650 First Month | ZERO Deposit!",
-  "url": "https://www.spareroom.co.uk/flatshare/london/aldgate_east/18396806",
-  "price_pcm": 650,
-  "price_raw": "\u00a3650 pcm",
-  "postcode": "E1",
-  "neighbourhood": "Aldgate East",
+  "title": "Spacious furnished double room",
+  "url": "https://www.spareroom.co.uk/flatshare/london/city_of_westminster/18532450",
+  "price_pcm": 950,
+  "price_raw": "\u00a3950 pcm",
+  "postcode": "W2",
+  "neighbourhood": "City of Westminster",
   "property_type": "flat",
-  "rooms_in_property": "5",
+  "rooms_in_property": "3",
   "advertiser_role": "agent",
   "days_old": 0,
   "days_old_known": true,
   "available_now": false,
-  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/10/04/100470868.jpg",
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/90/01/90016021.jpg",
   "verified": false,
-  "num_photos": 4,
+  "num_photos": 7,
   "risk_flags": [],
-  "lat": 51.5191262321215,
-  "lng": -0.0707388760799881,
-  "bills_included": "no",
-  "available": "Available now",
+  "lat": 51.5210428063717,
+  "lng": -0.178649660792162,
+  "bills_included": "yes",
+  "available": "15th Feb 2027",
   "min_term": "None",
   "max_term": "None",
-  "room_type": "",
+  "room_type": "double",
   "furnishings": "Furnished",
-  "description": "Looking for a comfortable home in a prime East London location without the expensive upfront costs? \ud83d\ude0dEnjoy city living, excellent transport connections and fantastic value for money with this fully furnished private room!\ud83c\udf89 SPECIAL MOVE-IN OFFER\ud83c\udff7\ufe0f First month: \u00a3650 ONLY!\ud83d\udcb7 \u00a3827 pcm",
-  "commute_minutes": 44,
-  "commute_summary": "44 min \u00b7 District",
-  "suitability": 61,
+  "description": "Venice Properties are pleased to present this spacious and bright double room available to rent within a shared property.The room comes furnished with a double bed, wardrobe, chest of drawers and table, offering a comfortable and practical living space. A large window provides pl",
+  "commute_minutes": 33,
+  "commute_summary": "33 min \u00b7 Circle \u2192 bus 360",
+  "suitability": 60,
   "score_breakdown": {
    "budget": {
-    "score": 0.829,
+    "score": 0.25,
     "weight": 0.35,
-    "points": 29.0,
-    "note": "\u00a3650 pcm (best value \u2264 \u00a3850)"
+    "points": 8.8,
+    "note": "\u00a3950 pcm \u2014 above your preferred \u00a3850"
    },
    "commute": {
-    "score": 0.52,
+    "score": 0.74,
     "weight": 0.4,
-    "points": 20.8,
-    "note": "44 min to Imperial"
+    "points": 29.6,
+    "note": "33 min to Imperial"
    },
    "bills": {
-    "score": 0.0,
+    "score": 1.0,
     "weight": 0.1,
-    "points": 0.0,
-    "note": "bills not included"
+    "points": 10.0,
+    "note": "bills included"
    },
    "tenancy": {
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-18 (late); no max term"
+    "note": "availability unknown; no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -832,6 +1152,70 @@
   }
  },
  {
+  "id": "18186583",
+  "source": "SpareRoom",
+  "title": "Double room in Westminster; Balcony",
+  "url": "https://www.spareroom.co.uk/flatshare/london/maida_vale/18186583",
+  "price_pcm": 900,
+  "price_raw": "\u00a3900 pcm",
+  "postcode": "W9",
+  "neighbourhood": "Maida Vale",
+  "property_type": "flat",
+  "rooms_in_property": "2",
+  "advertiser_role": "live in landlord",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": false,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
+  "verified": false,
+  "num_photos": 9,
+  "risk_flags": [],
+  "lat": 51.522551708552,
+  "lng": -0.195574706555617,
+  "bills_included": "yes",
+  "available": "31st Jan 2027",
+  "min_term": "4 months",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "Double room for rent in Westminster, includes a spacious living room and kitchen, close to central London. Shops and cafes 24 hours downstairs also busses and trains to central London very close. Comes with a huge and spacious private balcony. And free private garage 24 hour acce",
+  "commute_minutes": 42,
+  "commute_summary": "42 min \u00b7 bus 328 \u2192 bus 52",
+  "suitability": 59,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.425,
+    "weight": 0.35,
+    "points": 14.9,
+    "note": "\u00a3900 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.56,
+    "weight": 0.4,
+    "points": 22.4,
+    "note": "42 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
   "id": "18530064",
   "source": "SpareRoom",
   "title": "Double room in Fulham Palace Road",
@@ -874,6 +1258,70 @@
     "weight": 0.4,
     "points": 25.6,
     "note": "38 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18530383",
+  "source": "SpareRoom",
+  "title": "\ud83c\udfe1 Spacious Room in Shepherd\u2019s Bush\u2013All Bills Incl",
+  "url": "https://www.spareroom.co.uk/flatshare/london/shepherds_bush/18530383",
+  "price_pcm": 910,
+  "price_raw": "\u00a3910 pcm",
+  "postcode": "W12",
+  "neighbourhood": "Shepherds Bush",
+  "property_type": "flat",
+  "rooms_in_property": "5",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": false,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
+  "verified": false,
+  "num_photos": 6,
+  "risk_flags": [],
+  "lat": 51.506330637312,
+  "lng": -0.241249998215252,
+  "bills_included": "yes",
+  "available": "4th Jan 2027",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "",
+  "furnishings": "Furnished",
+  "description": "A fantastic opportunity to rent a comfortable room in the popular and well-connected area of Shepherd\u2019s Bush.The property offers excellent shared facilities, creating a comfortable and welcoming living environment. Residents have access to:\ud83d\udebf Two shared bathrooms, shared between j",
+  "commute_minutes": 43,
+  "commute_summary": "43 min \u00b7 bus 260 \u2192 bus 49",
+  "suitability": 57,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.39,
+    "weight": 0.35,
+    "points": 13.6,
+    "note": "\u00a3910 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.54,
+    "weight": 0.4,
+    "points": 21.6,
+    "note": "43 min to Imperial"
    },
    "bills": {
     "score": 1.0,
@@ -1024,60 +1472,60 @@
   }
  },
  {
-  "id": "16559949",
+  "id": "17567362",
   "source": "SpareRoom",
-  "title": "Sunny double rooms in a flat with balcony ",
-  "url": "https://www.spareroom.co.uk/flatshare/london/london_sw19/16559949",
-  "price_pcm": 795,
-  "price_raw": "\u00a3795 pcm",
-  "postcode": "SW19",
-  "neighbourhood": "London SW19",
-  "property_type": "flat",
-  "rooms_in_property": "4",
-  "advertiser_role": "live out landlord",
+  "title": "Bright Double with lots of storage ",
+  "url": "https://www.spareroom.co.uk/flatshare/london/acton/17567362",
+  "price_pcm": 920,
+  "price_raw": "\u00a3920 pcm",
+  "postcode": "W3",
+  "neighbourhood": "Acton",
+  "property_type": "house",
+  "rooms_in_property": "5",
+  "advertiser_role": "agent",
   "days_old": 0,
   "days_old_known": true,
-  "available_now": true,
-  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/69/33/69334510.jpg",
-  "verified": true,
-  "num_photos": 8,
+  "available_now": false,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/79/64/79646998.jpg",
+  "verified": false,
+  "num_photos": 5,
   "risk_flags": [],
-  "lat": 51.4465171735809,
-  "lng": -0.218716321486157,
-  "bills_included": "no",
-  "available": "27th Dec 2026",
+  "lat": 51.5150193270523,
+  "lng": -0.250039831331926,
+  "bills_included": "yes",
+  "available": "1st Jan 2027",
   "min_term": "6 months",
   "max_term": "None",
   "room_type": "double",
   "furnishings": "Furnished",
-  "description": "\ud83d\udcccPlease check the floor plan. Room 1 available from Dec 27.\ud83d\udcccThe flatTwo floors; \u2022 Four fully furnished double bedrooms;A bathroom with shower, bath\ud83d\udec0toilet \ud83d\udebdand sink, Extra toilet with sink downstairs.\u2022 Open kitchen including all mod cons, dishwasher, washing machine;\u2022 A large bri",
-  "commute_minutes": 43,
-  "commute_summary": "43 min \u00b7 bus 493 \u2192 District",
+  "description": "We are happy to present this lovely double room with lot of storage. Spacious house, large kitchen diner, living room with the sofa, washing machine and dryer. Sharing bathroom with 2 people only. Contact me today to arrange a viewing.",
+  "commute_minutes": 42,
+  "commute_summary": "42 min \u00b7 Central \u2192 Circle \u2192 bus 360",
   "suitability": 56,
   "score_breakdown": {
    "budget": {
-    "score": 0.663,
+    "score": 0.355,
     "weight": 0.35,
-    "points": 23.2,
-    "note": "\u00a3795 pcm (best value \u2264 \u00a3850)"
+    "points": 12.4,
+    "note": "\u00a3920 pcm \u2014 above your preferred \u00a3850"
    },
    "commute": {
-    "score": 0.54,
+    "score": 0.56,
     "weight": 0.4,
-    "points": 21.6,
-    "note": "43 min to Imperial"
+    "points": 22.4,
+    "note": "42 min to Imperial"
    },
    "bills": {
-    "score": 0.0,
+    "score": 1.0,
     "weight": 0.1,
-    "points": 0.0,
-    "note": "bills not included"
+    "points": 10.0,
+    "note": "bills included"
    },
    "tenancy": {
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-18 (late); no max term"
+    "note": "availability unknown; no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -1258,134 +1706,6 @@
     "weight": 0.4,
     "points": 23.2,
     "note": "41 min to Imperial"
-   },
-   "bills": {
-    "score": 1.0,
-    "weight": 0.1,
-    "points": 10.0,
-    "note": "bills included"
-   },
-   "tenancy": {
-    "score": 0.66,
-    "weight": 0.1,
-    "points": 6.6,
-    "note": "availability unknown; no max term"
-   },
-   "freshness": {
-    "score": 1.0,
-    "weight": 0.05,
-    "points": 5.0,
-    "note": "listed today"
-   }
-  }
- },
- {
-  "id": "18373922",
-  "source": "SpareRoom",
-  "title": "\u2b50No deposit\u2022 Aldgate East \u2022Liverpool St",
-  "url": "https://www.spareroom.co.uk/flatshare/london/aldgate_east/18373922",
-  "price_pcm": 855,
-  "price_raw": "\u00a3855 pcm",
-  "postcode": "E1",
-  "neighbourhood": "Aldgate East",
-  "property_type": "flat",
-  "rooms_in_property": "5",
-  "advertiser_role": "agent",
-  "days_old": 0,
-  "days_old_known": true,
-  "available_now": true,
-  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/58/76/58763560.jpg",
-  "verified": false,
-  "num_photos": 6,
-  "risk_flags": [],
-  "lat": 51.5191689864864,
-  "lng": -0.0720662050868218,
-  "bills_included": "no",
-  "available": "Available now",
-  "min_term": "None",
-  "max_term": "None",
-  "room_type": "",
-  "furnishings": "Furnished",
-  "description": "\ud83d\udd25 SPECIAL OFFER \u2013 REDUCED RENT FOR YOUR FIRST MONTH!Looking for a modern home in the heart of Central London?This flat in E1 offers bright, clean rooms just minutes from Aldgate East and Liverpool Street \u2014 perfect for students and young professionals.\ud83d\udccd Location: E1 \u2014 Aldgate East",
-  "commute_minutes": 43,
-  "commute_summary": "43 min \u00b7 District",
-  "suitability": 54,
-  "score_breakdown": {
-   "budget": {
-    "score": 0.583,
-    "weight": 0.35,
-    "points": 20.4,
-    "note": "\u00a3855 pcm \u2014 above your preferred \u00a3850"
-   },
-   "commute": {
-    "score": 0.54,
-    "weight": 0.4,
-    "points": 21.6,
-    "note": "43 min to Imperial"
-   },
-   "bills": {
-    "score": 0.0,
-    "weight": 0.1,
-    "points": 0.0,
-    "note": "bills not included"
-   },
-   "tenancy": {
-    "score": 0.66,
-    "weight": 0.1,
-    "points": 6.6,
-    "note": "available 2026-12-18 (late); no max term"
-   },
-   "freshness": {
-    "score": 1.0,
-    "weight": 0.05,
-    "points": 5.0,
-    "note": "listed today"
-   }
-  }
- },
- {
-  "id": "18186583",
-  "source": "SpareRoom",
-  "title": "Double room in Westminster; Balcony",
-  "url": "https://www.spareroom.co.uk/flatshare/london/maida_vale/18186583",
-  "price_pcm": 950,
-  "price_raw": "\u00a3950 pcm",
-  "postcode": "W9",
-  "neighbourhood": "Maida Vale",
-  "property_type": "flat",
-  "rooms_in_property": "2",
-  "advertiser_role": "live in landlord",
-  "days_old": 0,
-  "days_old_known": true,
-  "available_now": false,
-  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
-  "verified": false,
-  "num_photos": 9,
-  "risk_flags": [],
-  "lat": 51.522551708552,
-  "lng": -0.195574706555617,
-  "bills_included": "yes",
-  "available": "31st Jan 2027",
-  "min_term": "4 months",
-  "max_term": "None",
-  "room_type": "double",
-  "furnishings": "Furnished",
-  "description": "Double room for rent in Westminster, includes a spacious living room and kitchen, close to central London. Shops and cafes 24 hours downstairs also busses and trains to central London very close. Comes with a huge and spacious private balcony. And free private garage 24 hour acce",
-  "commute_minutes": 42,
-  "commute_summary": "42 min \u00b7 bus 328 \u2192 bus 52",
-  "suitability": 53,
-  "score_breakdown": {
-   "budget": {
-    "score": 0.25,
-    "weight": 0.35,
-    "points": 8.8,
-    "note": "\u00a3950 pcm \u2014 above your preferred \u00a3850"
-   },
-   "commute": {
-    "score": 0.56,
-    "weight": 0.4,
-    "points": 22.4,
-    "note": "42 min to Imperial"
    },
    "bills": {
     "score": 1.0,
