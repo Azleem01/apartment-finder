@@ -320,6 +320,70 @@
   }
  },
  {
+  "id": "18244888",
+  "source": "SpareRoom",
+  "title": "Single room, almost sole use of bathroom/kitchen",
+  "url": "https://www.spareroom.co.uk/flatshare/london/high_street_kensington/18244888",
+  "price_pcm": 950,
+  "price_raw": "\u00a3950 pcm",
+  "postcode": "W8",
+  "neighbourhood": "High Street Kensington",
+  "property_type": "flat",
+  "rooms_in_property": "2",
+  "advertiser_role": "live out landlord",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": false,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
+  "verified": false,
+  "num_photos": 8,
+  "risk_flags": [],
+  "lat": 51.4954103967029,
+  "lng": -0.190533558120887,
+  "bills_included": "yes",
+  "available": "4th Jan 2027",
+  "min_term": "6 months",
+  "max_term": "None",
+  "room_type": "single",
+  "furnishings": "Furnished",
+  "description": "Single room with almost sole use of bathroom and kitchen within a nice garden square, which is convenient for London City, Westend and Heathrow airport (district line, circle line, piccadilly line, numerous buses). 5-10 mins walk to Gloucester road, Earls Court and High Street Ke",
+  "commute_minutes": 16,
+  "commute_summary": "16 min \u00b7 bus 74",
+  "suitability": 68,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.25,
+    "weight": 0.35,
+    "points": 8.8,
+    "note": "\u00a3950 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.94,
+    "weight": 0.4,
+    "points": 37.6,
+    "note": "16 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
   "id": "18531692",
   "source": "SpareRoom",
   "title": "\ud83d\udca5 Cozy Room in Oval NOW\ud83d\udca5",
@@ -880,6 +944,70 @@
     "weight": 0.1,
     "points": 0.0,
     "note": "bills not included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-19 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18521893",
+  "source": "SpareRoom",
+  "title": "Amazing House in Kings Cross ",
+  "url": "https://www.spareroom.co.uk/flatshare/london/st_pancras/18521893",
+  "price_pcm": 900,
+  "price_raw": "\u00a3900 pcm",
+  "postcode": "NW1",
+  "neighbourhood": "St Pancras",
+  "property_type": "house",
+  "rooms_in_property": "4",
+  "advertiser_role": "live in landlord",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/74/49/74496811.jpg",
+  "verified": true,
+  "num_photos": 8,
+  "risk_flags": [],
+  "lat": 51.5329041145571,
+  "lng": -0.129575542255425,
+  "bills_included": "yes",
+  "available": "7th Jan 2027",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "",
+  "furnishings": "Furnished",
+  "description": "Spacious Rooms Available Opposite King\u2019s Cross Station \u2013 Coopers Lane, NW1 (Discounted Prices!)Two large double rooms and one single room are now available in a prime Central London location on Coopers Lane, NW1\u2014directly opposite King\u2019s Cross Station. Ideal for students or profes",
+  "commute_minutes": 42,
+  "commute_summary": "42 min \u00b7 Victoria \u2192 Circle \u2192 bus 70",
+  "suitability": 59,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.425,
+    "weight": 0.35,
+    "points": 14.9,
+    "note": "\u00a3900 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.56,
+    "weight": 0.4,
+    "points": 22.4,
+    "note": "42 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
    },
    "tenancy": {
     "score": 0.66,
