@@ -128,70 +128,6 @@
   }
  },
  {
-  "id": "18533453",
-  "source": "SpareRoom",
-  "title": " Single room with balcony in Parsons green ",
-  "url": "https://www.spareroom.co.uk/flatshare/london/parsons_green/18533453",
-  "price_pcm": 750,
-  "price_raw": "\u00a3750 pcm",
-  "postcode": "SW6",
-  "neighbourhood": "Parsons Green",
-  "property_type": "flat",
-  "rooms_in_property": "5",
-  "advertiser_role": "agent",
-  "days_old": 0,
-  "days_old_known": true,
-  "available_now": false,
-  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/93/84/93846051.jpg",
-  "verified": false,
-  "num_photos": 6,
-  "risk_flags": [],
-  "lat": 51.4688126157063,
-  "lng": -0.198394717880343,
-  "bills_included": "yes",
-  "available": "2nd Jan 2027",
-  "min_term": "6 months",
-  "max_term": "None",
-  "room_type": "single",
-  "furnishings": "Furnished",
-  "description": "Bright double room in a friendly 4-bed flat at SW6The full deposit is the price monthly but they can pay it in two installments\ud83c\udfe1Room1\u00a3750/month Available from 02 JanuarySingle occupancy(room shown in the video)All bills are includedFlatmates: 1 female, 2 males \u2013 sociable and tidy",
-  "commute_minutes": 39,
-  "commute_summary": "39 min \u00b7 District",
-  "suitability": 71,
-  "score_breakdown": {
-   "budget": {
-    "score": 0.714,
-    "weight": 0.35,
-    "points": 25.0,
-    "note": "\u00a3750 pcm (best value \u2264 \u00a3850)"
-   },
-   "commute": {
-    "score": 0.62,
-    "weight": 0.4,
-    "points": 24.8,
-    "note": "39 min to Imperial"
-   },
-   "bills": {
-    "score": 1.0,
-    "weight": 0.1,
-    "points": 10.0,
-    "note": "bills included"
-   },
-   "tenancy": {
-    "score": 0.66,
-    "weight": 0.1,
-    "points": 6.6,
-    "note": "availability unknown; no max term"
-   },
-   "freshness": {
-    "score": 1.0,
-    "weight": 0.05,
-    "points": 5.0,
-    "note": "listed today"
-   }
-  }
- },
- {
   "id": "15409043",
   "source": "SpareRoom",
   "title": "Double Room Available/3 Bed Garden House",
@@ -234,6 +170,70 @@
     "weight": 0.4,
     "points": 24.0,
     "note": "40 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "17852554",
+  "source": "SpareRoom",
+  "title": "Double Room To Rent, Camberwell",
+  "url": "https://www.spareroom.co.uk/flatshare/london/camberwell/17852554",
+  "price_pcm": 750,
+  "price_raw": "\u00a3750 pcm",
+  "postcode": "SE5",
+  "neighbourhood": "Camberwell",
+  "property_type": "flat",
+  "rooms_in_property": "2",
+  "advertiser_role": "live in landlord",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": false,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/98/21/98214980.jpg",
+  "verified": false,
+  "num_photos": 8,
+  "risk_flags": [],
+  "lat": 51.4758474374156,
+  "lng": -0.0955764633664707,
+  "bills_included": "yes",
+  "available": "2nd Jan 2027",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "Room To Rent - Camberwell GreenIn clean, modern, 3rd floor apartment with lift accessRoom is fully furnished - double bed, desk & chair, clothes rail, drawers, mirror & lampShared kitchen, main bathroom and a spare WC Room has view of \u2018The Shard\u2019 Good transport links - Within wal",
+  "commute_minutes": 42,
+  "commute_summary": "42 min \u00b7 bus 436 \u2192 bus 360",
+  "suitability": 69,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.714,
+    "weight": 0.35,
+    "points": 25.0,
+    "note": "\u00a3750 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.56,
+    "weight": 0.4,
+    "points": 22.4,
+    "note": "42 min to Imperial"
    },
    "bills": {
     "score": 1.0,
@@ -960,6 +960,70 @@
   }
  },
  {
+  "id": "18538264",
+  "source": "SpareRoom",
+  "title": "Double Room to\u00a0Rent - Acton, West London \ud83c\udfe1",
+  "url": "https://www.spareroom.co.uk/flatshare/london/acton/18538264",
+  "price_pcm": 783,
+  "price_raw": "\u00a3783 pcm",
+  "postcode": "W3",
+  "neighbourhood": "Acton",
+  "property_type": "flat",
+  "rooms_in_property": "3",
+  "advertiser_role": "current flatmate",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": false,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/93/61/93616140.jpg",
+  "verified": false,
+  "num_photos": 5,
+  "risk_flags": [],
+  "lat": 51.5061298908732,
+  "lng": -0.269057255025456,
+  "bills_included": "no",
+  "available": "10th Jan 2027",
+  "min_term": "6 months",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "\u2728 Details:\u2022 Location: Acton, West London\u2022 Rent: \u00a3783/month\u2022 Bills: Approximately \u00a3120-150/month\u2022 Fully furnished and ready to move in\u2022 Move-in date: January 10, 2027\ud83c\udfe0 The House:\u2022 You\u2019ll be living with 2 young professional girls\u2022 Shared bathroom with just one other housemate\u2022 Frie",
+  "commute_minutes": 42,
+  "commute_summary": "42 min \u00b7 bus E3 \u2192 Piccadilly",
+  "suitability": 58,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.677,
+    "weight": 0.35,
+    "points": 23.7,
+    "note": "\u00a3783 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.56,
+    "weight": 0.4,
+    "points": 22.4,
+    "note": "42 min to Imperial"
+   },
+   "bills": {
+    "score": 0.0,
+    "weight": 0.1,
+    "points": 0.0,
+    "note": "bills not included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "availability unknown; no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
   "id": "16765188",
   "source": "SpareRoom",
   "title": "Double & Single Bedroom for Male in King\u2019S Cross",
@@ -1584,6 +1648,70 @@
     "weight": 0.1,
     "points": 4.0,
     "note": "bills not stated"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-26 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18536741",
+  "source": "SpareRoom",
+  "title": "Stylish Modern Double Room | Putney SW15",
+  "url": "https://www.spareroom.co.uk/flatshare/london/east_putney/18536741",
+  "price_pcm": 900,
+  "price_raw": "\u00a3900 pcm",
+  "postcode": "SW15",
+  "neighbourhood": "East Putney",
+  "property_type": "flat",
+  "rooms_in_property": "4",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/10/22/102219274.jpg",
+  "verified": false,
+  "num_photos": 7,
+  "risk_flags": [],
+  "lat": 51.4525386345698,
+  "lng": -0.234043426086559,
+  "bills_included": "no",
+  "available": "Available now",
+  "min_term": "2 months",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "The room features a stunning wooden slat feature wall, contemporary lighting and stylish furnishings, creating a warm and elegant atmosphere.\ud83d\udccd Location: Innes Gardens, Putney, SW15\ud83d\udcb7 Rent: \u00a3900 per month\ud83d\udcc5 Available: NOW\u2728 Property Highlights\u2022 Beautifully furnished double room\u2022 Styl",
+  "commute_minutes": 45,
+  "commute_summary": "45 min \u00b7 bus 85 \u2192 District",
+  "suitability": 46,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.425,
+    "weight": 0.35,
+    "points": 14.9,
+    "note": "\u00a3900 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.5,
+    "weight": 0.4,
+    "points": 20.0,
+    "note": "45 min to Imperial"
+   },
+   "bills": {
+    "score": 0.0,
+    "weight": 0.1,
+    "points": 0.0,
+    "note": "bills not included"
    },
    "tenancy": {
     "score": 0.66,
