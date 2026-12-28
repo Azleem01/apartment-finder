@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-27T20:27:57.512095+00:00",
- "generated_at_human": "Sun 27 Dec 2026, 20:27 UTC",
- "count": 26,
- "scanned": 239,
- "within_budget": 237,
+ "generated_at": "2026-12-28T00:43:04.587286+00:00",
+ "generated_at_human": "Mon 28 Dec 2026, 00:43 UTC",
+ "count": 30,
+ "scanned": 241,
+ "within_budget": 240,
  "posted_within_days": 0,
  "sources": [
   "SpareRoom"
  ],
  "scanned_by_source": {
-  "SpareRoom": 239
+  "SpareRoom": 241
  },
  "results_by_source": {
-  "SpareRoom": 26
+  "SpareRoom": 30
  },
  "budget": {
   "min": 500,
@@ -22,6 +22,6 @@
  "commute": {
   "destination": "SW7 2AZ",
   "max_minutes": 45,
-  "depart": "20261228 0900"
+  "depart": "20270104 0900"
  }
 }

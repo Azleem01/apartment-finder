@@ -64,70 +64,6 @@
   }
  },
  {
-  "id": "17933535",
-  "source": "SpareRoom",
-  "title": "One Room in London Near Tube Station     ",
-  "url": "https://www.spareroom.co.uk/flatshare/london/holland_park/17933535",
-  "price_pcm": 800,
-  "price_raw": "\u00a3800 pcm",
-  "postcode": "W11",
-  "neighbourhood": "Holland Park",
-  "property_type": "flat",
-  "rooms_in_property": "3",
-  "advertiser_role": "live out landlord",
-  "days_old": 0,
-  "days_old_known": true,
-  "available_now": true,
-  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
-  "verified": false,
-  "num_photos": 3,
-  "risk_flags": [],
-  "lat": 51.5079730144559,
-  "lng": -0.213146622718126,
-  "bills_included": "yes",
-  "available": "27th Dec 2026",
-  "min_term": "6 months",
-  "max_term": "24 months",
-  "room_type": "",
-  "furnishings": "Furnished",
-  "description": "Three rooms furnished Flat in London, near Holland Park Underground Station,one small single room at this Flat, is available for rent,Two rooms at this Flat is rented by two ladies & they are looking for one convenient lady to rent the one available room & to live with them at th",
-  "commute_minutes": 38,
-  "commute_summary": "38 min \u00b7 bus 49",
-  "suitability": 71,
-  "score_breakdown": {
-   "budget": {
-    "score": 0.657,
-    "weight": 0.35,
-    "points": 23.0,
-    "note": "\u00a3800 pcm (best value \u2264 \u00a3850)"
-   },
-   "commute": {
-    "score": 0.64,
-    "weight": 0.4,
-    "points": 25.6,
-    "note": "38 min to Imperial"
-   },
-   "bills": {
-    "score": 1.0,
-    "weight": 0.1,
-    "points": 10.0,
-    "note": "bills included"
-   },
-   "tenancy": {
-    "score": 0.7,
-    "weight": 0.1,
-    "points": 7.0,
-    "note": "available 2026-12-27 (late); stay up to 24 months"
-   },
-   "freshness": {
-    "score": 1.0,
-    "weight": 0.05,
-    "points": 5.0,
-    "note": "listed today"
-   }
-  }
- },
- {
   "id": "15409043",
   "source": "SpareRoom",
   "title": "Double Room Available/3 Bed Garden House",
@@ -245,7 +181,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -384,6 +320,70 @@
   }
  },
  {
+  "id": "18536894",
+  "source": "SpareRoom",
+  "title": "Large Double Rooms in Central London",
+  "url": "https://www.spareroom.co.uk/flatshare/london/bayswater/18536894",
+  "price_pcm": 820,
+  "price_raw": "\u00a3820 pcm",
+  "postcode": "W2",
+  "neighbourhood": "Bayswater",
+  "property_type": "flat",
+  "rooms_in_property": "5",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
+  "verified": false,
+  "num_photos": 11,
+  "risk_flags": [],
+  "lat": 51.5198734930757,
+  "lng": -0.198476971450975,
+  "bills_included": "no",
+  "available": "Available now",
+  "min_term": "3 months",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "SPACIOUS DOUBLE ROOMS | 5-BEDROOM FLAT | BAYSWATER / WESTMINSTER | W2Bright and spacious double rooms now available in a well-maintained 5-bedroom flat, ideally located in the highly desirable Bayswater / Notting Hill / Westminster area of Central London.Offering generous living ",
+  "commute_minutes": 29,
+  "commute_summary": "29 min \u00b7 bus 70",
+  "suitability": 66,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.634,
+    "weight": 0.35,
+    "points": 22.2,
+    "note": "\u00a3820 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.81,
+    "weight": 0.4,
+    "points": 32.4,
+    "note": "29 min to Imperial"
+   },
+   "bills": {
+    "score": 0.0,
+    "weight": 0.1,
+    "points": 0.0,
+    "note": "bills not included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-28 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
   "id": "17495475",
   "source": "SpareRoom",
   "title": "Double & Single in House share SW11 Lavender hill",
@@ -437,7 +437,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -501,7 +501,73 @@
     "score": 0.7,
     "weight": 0.1,
     "points": 7.0,
-    "note": "available 2026-12-27 (late); stay up to 24 months"
+    "note": "available 2026-12-28 (late); stay up to 24 months"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18538881",
+  "source": "SpareRoom",
+  "title": "Spare room",
+  "url": "https://www.spareroom.co.uk/flatshare/london/lambeth/18538881",
+  "price_pcm": 800,
+  "price_raw": "\u00a3800 pcm",
+  "postcode": "SE11",
+  "neighbourhood": "Lambeth",
+  "property_type": "flat",
+  "rooms_in_property": "2",
+  "advertiser_role": "current flatmate",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
+  "verified": false,
+  "num_photos": 0,
+  "risk_flags": [
+   "No photos in the ad"
+  ],
+  "lat": 51.4945162662717,
+  "lng": -0.112057159490603,
+  "bills_included": "yes",
+  "available": "Available now",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "",
+  "furnishings": "Unfurnished",
+  "description": "Accommodation : one spare room for rent Council Tax band : CAbout: ONE spare room for rent in se11, five mins walk from Lambeth North Station. There is an empty room within the property and therefore would like to offer a student or working professional, the opportunity of a near",
+  "commute_minutes": 43,
+  "commute_summary": "43 min \u00b7 bus 148 \u2192 District",
+  "suitability": 66,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.657,
+    "weight": 0.35,
+    "points": 23.0,
+    "note": "\u00a3800 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.54,
+    "weight": 0.4,
+    "points": 21.6,
+    "note": "43 min to Imperial"
+   },
+   "bills": {
+    "score": 1.0,
+    "weight": 0.1,
+    "points": 10.0,
+    "note": "bills included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -695,7 +761,71 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18535036",
+  "source": "SpareRoom",
+  "title": "Double Bedroom to Rent \u2013 SW11 3Qs",
+  "url": "https://www.spareroom.co.uk/flatshare/london/battersea/18535036",
+  "price_pcm": 850,
+  "price_raw": "\u00a3850 pcm",
+  "postcode": "SW11",
+  "neighbourhood": "Battersea",
+  "property_type": "flat",
+  "rooms_in_property": "3",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "https://photos2.spareroom.co.uk/images/flatshare/listings/square/99/34/99341239.jpg",
+  "verified": false,
+  "num_photos": 1,
+  "risk_flags": [],
+  "lat": 51.4653967454417,
+  "lng": -0.180561304735437,
+  "bills_included": "no",
+  "available": "Available now",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "\ud83c\udfe1 **DOUBLE BEDROOM TO RENT \u2013 SW11 3QS, BATTERSEA, LONDON**A spacious double bedroom is available in a 3-bedroom flat located in the popular Battersea area of London. The property offers convenient transport connections and is suitable for a single person or a couple.\ud83c\udfe0 **Property ",
+  "commute_minutes": 37,
+  "commute_summary": "37 min \u00b7 bus 44 \u2192 bus 49 \u2192 bus 360",
+  "suitability": 59,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.6,
+    "weight": 0.35,
+    "points": 21.0,
+    "note": "\u00a3850 pcm (best value \u2264 \u00a3850)"
+   },
+   "commute": {
+    "score": 0.66,
+    "weight": 0.4,
+    "points": 26.4,
+    "note": "37 min to Imperial"
+   },
+   "bills": {
+    "score": 0.0,
+    "weight": 0.1,
+    "points": 0.0,
+    "note": "bills not included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -759,7 +889,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -887,7 +1017,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -951,7 +1081,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -1143,7 +1273,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -1271,7 +1401,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -1335,7 +1465,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -1399,7 +1529,71 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "18536552",
+  "source": "SpareRoom",
+  "title": "Big Double Rooms near Nine Elms ",
+  "url": "https://www.spareroom.co.uk/flatshare/london/oval/18536552",
+  "price_pcm": 910,
+  "price_raw": "\u00a3910 pcm",
+  "postcode": "SW8",
+  "neighbourhood": "Oval",
+  "property_type": "property",
+  "rooms_in_property": "5",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
+  "verified": false,
+  "num_photos": 7,
+  "risk_flags": [],
+  "lat": 51.4820455782532,
+  "lng": -0.117619186922441,
+  "bills_included": "no",
+  "available": "Available now",
+  "min_term": "3 months",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "SPACIOUS DOUBLE ROOMS | 5-BEDROOM PROPERTY | OVAL & NINE ELMSTwo bright and spacious double bedrooms in a well-maintained 5-bedroom property, now available in the popular Oval/Kennington/Nine Elms area of South West London.Offering generous living space, a comfortable atmosphere ",
+  "commute_minutes": 36,
+  "commute_summary": "36 min \u00b7 bus 436 \u2192 bus 360",
+  "suitability": 52,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.39,
+    "weight": 0.35,
+    "points": 13.6,
+    "note": "\u00a3910 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.68,
+    "weight": 0.4,
+    "points": 27.2,
+    "note": "36 min to Imperial"
+   },
+   "bills": {
+    "score": 0.0,
+    "weight": 0.1,
+    "points": 0.0,
+    "note": "bills not included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -1527,7 +1721,7 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
@@ -1591,7 +1785,71 @@
     "score": 0.66,
     "weight": 0.1,
     "points": 6.6,
-    "note": "available 2026-12-27 (late); no max term"
+    "note": "available 2026-12-28 (late); no max term"
+   },
+   "freshness": {
+    "score": 1.0,
+    "weight": 0.05,
+    "points": 5.0,
+    "note": "listed today"
+   }
+  }
+ },
+ {
+  "id": "10594141",
+  "source": "SpareRoom",
+  "title": "Amazing Double Rooms in Acton Central! Zone 3 ",
+  "url": "https://www.spareroom.co.uk/flatshare/london/east_acton/10594141",
+  "price_pcm": 920,
+  "price_raw": "\u00a3920 pcm",
+  "postcode": "W3",
+  "neighbourhood": "East Acton",
+  "property_type": "flat",
+  "rooms_in_property": "2",
+  "advertiser_role": "agent",
+  "days_old": 0,
+  "days_old_known": true,
+  "available_now": true,
+  "image": "/img/spareroom/v4/icons/profilepic_unisex.gif",
+  "verified": false,
+  "num_photos": 8,
+  "risk_flags": [],
+  "lat": 51.5060073247401,
+  "lng": -0.256825888770051,
+  "bills_included": "no",
+  "available": "28th Dec 2026",
+  "min_term": "None",
+  "max_term": "None",
+  "room_type": "double",
+  "furnishings": "Furnished",
+  "description": "One double room available for a couple or a single occupant in a great location! Only 5min walk to Acton Central (Overground), 15 min walk to East Acton ( Central line) and 7min by bus or 20-25min walk to Shepherd's Bush Market Station (Hammersmith & City and Circle line).The bus",
+  "commute_minutes": 42,
+  "commute_summary": "42 min \u00b7 bus 207 \u2192 bus C1 \u2192 bus 360",
+  "suitability": 46,
+  "score_breakdown": {
+   "budget": {
+    "score": 0.355,
+    "weight": 0.35,
+    "points": 12.4,
+    "note": "\u00a3920 pcm \u2014 above your preferred \u00a3850"
+   },
+   "commute": {
+    "score": 0.56,
+    "weight": 0.4,
+    "points": 22.4,
+    "note": "42 min to Imperial"
+   },
+   "bills": {
+    "score": 0.0,
+    "weight": 0.1,
+    "points": 0.0,
+    "note": "bills not included"
+   },
+   "tenancy": {
+    "score": 0.66,
+    "weight": 0.1,
+    "points": 6.6,
+    "note": "available 2026-12-28 (late); no max term"
    },
    "freshness": {
     "score": 1.0,
